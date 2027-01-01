@@ -1,17 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="170" viewBox="0 0 480 170" role="img" aria-labelledby="logoTitle logoDesc">
-  <title id="logoTitle">云墨小站 暗黑模式透明标志</title>
-  <desc id="logoDesc">适配深色网页背景的透明底标志，书法体云墨小站与青蓝琥珀薄荷绿三色光环</desc>
-  <circle cx="206" cy="70" r="50" fill="none" stroke="#1E2933" stroke-width="1"/>
-  <circle cx="206" cy="70" r="42" fill="none" stroke="#38BDF8" stroke-width="7" stroke-linecap="round" stroke-dasharray="72 192" transform="rotate(-90 206 70)"/>
-  <circle cx="206" cy="70" r="42" fill="none" stroke="#FBBF24" stroke-width="7" stroke-linecap="round" stroke-dasharray="72 192" stroke-dashoffset="-88" transform="rotate(-90 206 70)"/>
-  <circle cx="206" cy="70" r="42" fill="none" stroke="#34D399" stroke-width="7" stroke-linecap="round" stroke-dasharray="72 192" stroke-dashoffset="-176" transform="rotate(-90 206 70)"/>
-  <g fill="#F3F4F6" font-family="STKaiti, KaiTi, Kaiti SC, 楷体, Songti SC, serif" font-size="48" text-anchor="middle">
-    <text x="138" y="86">云</text>
-    <text x="206" y="86">墨</text>
-    <text x="274" y="86">小</text>
-    <text x="342" y="86">站</text>
-  </g>
-  <line x1="112" y1="132" x2="176" y2="132" stroke="#334155" stroke-width="1"/>
-  <text x="240" y="136" fill="#94A3B8" font-family="Helvetica Neue, Arial, sans-serif" font-size="12" letter-spacing="4" text-anchor="middle">YUNMENG BLOG</text>
-  <line x1="304" y1="132" x2="368" y2="132" stroke="#334155" stroke-width="1"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="170" aria-labelledby="logoTitle logoDesc" role="img" viewBox="0 0 480 170"><title id="logoTitle">云墨小站 暗黑模式透明标志</title><desc id="logoDesc">适配深色网页背景的透明底标志，书法体云墨小站与青蓝琥珀薄荷绿三色光环</desc><circle cx="206" cy="70" r="50" fill="none" stroke="#1E2933" stroke-width="1"/><circle cx="206" cy="70" r="42" fill="none" stroke="#38BDF8" stroke-dasharray="72 192" stroke-linecap="round" stroke-width="7" transform="rotate(-90 206 70)"/><circle cx="206" cy="70" r="42" fill="none" stroke="#FBBF24" stroke-dasharray="72 192" stroke-dashoffset="-88" stroke-linecap="round" stroke-width="7" transform="rotate(-90 206 70)"/><circle cx="206" cy="70" r="42" fill="none" stroke="#34D399" stroke-dasharray="72 192" stroke-dashoffset="-176" stroke-linecap="round" stroke-width="7" transform="rotate(-90 206 70)"/><g fill="#F3F4F6" font-family="STKaiti, KaiTi, Kaiti SC, 楷体, Songti SC, serif" font-size="48" text-anchor="middle"><text x="138" y="86">云</text><text x="206" y="86">墨</text><text x="274" y="86">小</text><text x="342" y="86">站</text></g><line x1="112" x2="176" y1="132" y2="132" stroke="#334155" stroke-width="1"/><text x="240" y="136" fill="#94A3B8" font-family="Helvetica Neue, Arial, sans-serif" font-size="12" letter-spacing="4" text-anchor="middle">YUNMENG BLOG</text><line x1="304" x2="368" y1="132" y2="132" stroke="#334155" stroke-width="1"/></svg>
