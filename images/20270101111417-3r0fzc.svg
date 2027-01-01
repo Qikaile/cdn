@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 170" role="img" aria-labelledby="logoTitle logoDesc">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="170" viewBox="0 0 480 170" role="img" aria-labelledby="logoTitle logoDesc">
   <title id="logoTitle">云墨小站 暗黑模式透明标志</title>
   <desc id="logoDesc">适配深色网页背景的透明底标志，书法体云墨小站与青蓝琥珀薄荷绿三色光环</desc>
   <circle cx="206" cy="70" r="50" fill="none" stroke="#1E2933" stroke-width="1"/>
